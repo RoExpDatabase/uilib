@@ -45,7 +45,7 @@ local function scaleUI(frame)
 end
 
 function lib:CreateWindow(name)
-	local ScreenGui = Instance.new("ScreenGui", game.Players.LocalPlayer.PlayerGui)
+	local ScreenGui = Instance.new("ScreenGui", game.CoreGui)
 	ScreenGui.Name = name
 	ScreenGui.ResetOnSpawn = false
 
